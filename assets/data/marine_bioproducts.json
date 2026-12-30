@@ -1,0 +1,113 @@
+{
+  "disease_biocontrols": {
+    "Bacterial diseases - Aeromoniasis": {
+      "pathogen": "Aeromonas hydrophila (Gram-negative bacteria)",
+      "severity": "High",
+      "bioproduct_name": "Marine Bacillus Probiotic + Chitosan-Alginate Bio-Feed",
+      "marine_source": "Marine sediment Bacillus subtilis & Crustacean shell Chitosan",
+      "mechanism": "Competitive exclusion in gut & bacteriocin secretion against Aeromonas",
+      "dosage_protocol": "2.0 g/kg feed (0.5% low-MW Chitosan coating) for 10 days",
+      "lab_qc_note": "Verify probiotic viability (>10^8 CFU/g) before feed coating"
+    },
+    "Bacterial gill disease": {
+      "pathogen": "Flavobacterium branchiophilum",
+      "severity": "High",
+      "bioproduct_name": "Fucoidan & Ulvan Bio-Immersion Extract",
+      "marine_source": "Brown seaweed (Sargassum) & Green macroalgae (Ulva)",
+      "mechanism": "Sulfated polysaccharides inhibit bacterial adhesion on gill lamellae",
+      "dosage_protocol": "15 mg/L immersion bath for 60 minutes with high aeration",
+      "lab_qc_note": "Monitor dissolved oxygen (>6.0 mg/L) and ammonia levels"
+    },
+    "Bacterial Red disease": {
+      "pathogen": "Vibrio anguillarum / Pseudomonas spp.",
+      "severity": "Critical",
+      "bioproduct_name": "Marine Actinomycetes Antimicrobial Peptides (AMPs)",
+      "marine_source": "Marine Streptomyces spp. bioactive secondary metabolites",
+      "mechanism": "Disrupts bacterial cell membrane integrity without antibiotic resistance",
+      "dosage_protocol": "1.5 mL/kg bio-encapsulated feed twice daily for 7 days",
+      "lab_qc_note": "Perform agar well diffusion assay (Zone of Inhibition >14 mm)"
+    },
+    "Fungal diseases Saprolegniasis": {
+      "pathogen": "Saprolegnia parasitica (Oomycete)",
+      "severity": "Moderate",
+      "bioproduct_name": "Quaternized Marine Chitosan + Carrageenan Hydrogel",
+      "marine_source": "Shrimp shell chitin & Red algae (Kappaphycus alvarezii)",
+      "mechanism": "Positively charged chitosan binds negatively charged fungal hyphae",
+      "dosage_protocol": "25 ppm bath treatment for 45 minutes on alternate days",
+      "lab_qc_note": "Check solution pH (6.5 - 7.0) for optimal chitosan solubility"
+    },
+    "Healthy Fish": {
+      "pathogen": "None Detected (Healthy Specimen)",
+      "severity": "Safe",
+      "bioproduct_name": "Astaxanthin & Omega-3 Microalgal Booster",
+      "marine_source": "Haematococcus pluvialis & Nannochloropsis oculata",
+      "mechanism": "Enhances innate antioxidant defense and mucosal immunity",
+      "dosage_protocol": "1.0% dry microalgal biomass supplement in maintenance diet",
+      "lab_qc_note": "Routine water quality & heavy metal compliance within safe limits"
+    },
+    "Parasitic diseases": {
+      "pathogen": "Ichthyophthirius / Trichodina ectoparasites",
+      "severity": "Moderate",
+      "bioproduct_name": "Phlorotannin & Bromophenol Algal Bio-Extract",
+      "marine_source": "Brown macroalgae (Ecklonia / Laminaria spp.)",
+      "mechanism": "Disrupts parasite osmoregulation and cyst attachment",
+      "dosage_protocol": "10 mg/L tank bio-treatment for 3 consecutive days",
+      "lab_qc_note": "Verify polyphenol content via Folin-Ciocalteu assay"
+    },
+    "Viral diseases White tail disease": {
+      "pathogen": "Macrobrachium rosenbergii nodavirus (MrNV)",
+      "severity": "Critical",
+      "bioproduct_name": "Sulfated Galactan & Beta-Glucan Immunostimulant",
+      "marine_source": "Red seaweed (Gracilaria) & Marine yeast (Debaryomyces)",
+      "mechanism": "Upregulates prophenoloxidase (proPO) and antiviral immune genes",
+      "dosage_protocol": "3.0 g/kg feed for 14 days + strict biosecurity quarantine",
+      "lab_qc_note": "Confirm viral load reduction via RT-PCR / hemocyte count QC"
+    }
+  },
+  "marine_enzymes": [
+    {
+      "id": "ENZ-01",
+      "name": "Marine L-Asparaginase (Glutaminase-Free)",
+      "source_organism": "Halomonas elongata / Marine Streptomyces sp.",
+      "ec_number": "EC 3.5.1.1",
+      "optimal_ph": "7.5 - 8.5",
+      "optimal_temp": "37°C (Halotolerant up to 10% NaCl)",
+      "application": "Antileukemic therapeutic (ALL) & Acrylamide mitigation in seafood/baked products",
+      "assay_method": "Nesslerization Assay (Ammonia release at 450 nm)",
+      "highlight_tag": "Featured Research"
+    },
+    {
+      "id": "ENZ-02",
+      "name": "Marine Chitinase",
+      "source_organism": "Vibrio alginolyticus / Pseudoalteromonas sp.",
+      "ec_number": "EC 3.2.1.14",
+      "optimal_ph": "6.5 - 7.5",
+      "optimal_temp": "40°C",
+      "application": "Bioconversion of shrimp shell waste into chitooligosaccharides (COS) & antifungal biocontrol",
+      "assay_method": "DNS Method (Reducing sugar estimation at 540 nm)",
+      "highlight_tag": "Blue Biorefinery"
+    },
+    {
+      "id": "ENZ-03",
+      "name": "Alginate Lyase",
+      "source_organism": "Flavobacterium sp. / Marine Alteromonas",
+      "ec_number": "EC 4.2.2.3",
+      "optimal_ph": "7.5 - 8.0",
+      "optimal_temp": "35°C",
+      "application": "Degradation of brown seaweed alginate into bioactive alginate oligosaccharides (AOS)",
+      "assay_method": "UV Spectrophotometry (Double bond formation at 235 nm)",
+      "highlight_tag": "Seaweed Valorization"
+    },
+    {
+      "id": "ENZ-04",
+      "name": "Cold-Active Marine Protease",
+      "source_organism": "Pseudoalteromonas haloplanktis",
+      "ec_number": "EC 3.4.21",
+      "optimal_ph": "8.0 - 9.0",
+      "optimal_temp": "15°C - 25°C",
+      "application": "Low-temperature fish protein hydrolysate extraction & bioactive peptide production",
+      "assay_method": "Casein Digestion / Lowry Protein Assay at 660 nm",
+      "highlight_tag": "Marine Bioprocessing"
+    }
+  ]
+}
