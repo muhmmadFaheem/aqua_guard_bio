@@ -43,7 +43,8 @@ Designed to connect analytical wet-lab concepts with on-device machine learning,
 * **Dataset:** Freshwater & Aquaculture Fish Disease Dataset (`7` classes across train and test splits).
 * **Deployment:** Exported to `.tflite` format (`assets/ml/aquaguard_model.tflite`) for offline mobile inference.
 * **Training Notebook:** Available in the repository root as [`Aqua_Guard_Bio.ipynb`](./Aqua_Guard_Bio.ipynb).
-* **Current Model Note:** Training accuracy reaches ~`0.88` while validation accuracy plateaus lower (~`0.35–0.45`), indicating overfitting on the current split. Planned updates include stronger data augmentation, class balancing, fine-tuning schedules, and reporting per-class test F1-scores with a confusion matrix.
+* **Model Accuracy:** Over 20 epochs (`0–19`), training accuracy rises from ~0.32 to ~0.82 and validation accuracy rises from ~0.52 to ~0.86 (dropout applied during training explains why validation stays slightly above training). Planned updates include reporting per-class test F1-scores and a confusion matrix on a held-out test set.
+
 
 ![AquaGuard Bio Model Accuracy](screenshots/training_accuracy.png)
 
