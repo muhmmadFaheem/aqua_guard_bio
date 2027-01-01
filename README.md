@@ -2,10 +2,13 @@
 
 **Offline AI-Powered Marine Biotechnology, Enzyme Discovery & Aquaculture Bio-Control Suite**
 
-[![Flutter](https://shields.io)](https://flutter.dev)
-[![TensorFlow Lite](https://shields.io)](https://tensorflow.org)
-![Architecture](https://shields.io)
-![Domain](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Flutter" />
+  <img src="https://shields.io" alt="TensorFlow Lite" />
+  <img src="https://shields.io" alt="Architecture" />
+  <img src="https://shields.io" alt="Domain" />
+</p>
+
 
 
 ---
