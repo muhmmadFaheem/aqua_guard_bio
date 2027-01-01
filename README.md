@@ -95,3 +95,9 @@ lib/
     ├── scanner_view.dart
     ├── enzyme_explorer_view.dart
     └── lab_qc_view.dart
+
+## bash
+git clone https://github.com/muhmmadFaheem/aqua_guard_bio.git
+cd aqua_guard_bio
+
+
