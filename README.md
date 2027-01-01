@@ -2,12 +2,8 @@
 
 **Offline AI-Powered Marine Biotechnology, Enzyme Discovery & Aquaculture Bio-Control Suite**
 
-<p>
-  <img src="https://shields.io" alt="Flutter" />
-  <img src="https://shields.io" alt="TensorFlow Lite" />
-  <img src="https://shields.io" alt="Architecture" />
-  <img src="https://shields.io" alt="Domain" />
-</p>
+`Flutter 3.x` • `TensorFlow Lite (MobileNetV2)` • `Clean MVC + GetX` • `Marine Biotechnology`
+
 
 
 
