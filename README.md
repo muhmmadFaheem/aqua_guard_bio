@@ -4,8 +4,9 @@
 
 [![Flutter](https://shields.io)](https://flutter.dev)
 [![TensorFlow Lite](https://shields.io)](https://tensorflow.org)
-[![Architecture](https://shields.io)]()
-[![Domain](https://shields.io)]()
+![Architecture](https://shields.io)
+![Domain](https://shields.io)
+
 
 ---
 
@@ -96,8 +97,5 @@ lib/
     ├── enzyme_explorer_view.dart
     └── lab_qc_view.dart
 
-## bash
-git clone https://github.com/muhmmadFaheem/aqua_guard_bio.git
-cd aqua_guard_bio
 
 
